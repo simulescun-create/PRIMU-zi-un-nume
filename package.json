@@ -1,0 +1,16 @@
+{
+  "name": "battle-of-the-brainrot",
+  "version": "1.0.0",
+  "description": "The Battle of the Brainrot - RPG medieval in Valahia",
+  "main": "electron-main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "dependencies": {
+    "phaser": "^3.60.0"
+  },
+  "devDependencies": {
+    "electron": "^28.1.0"
+  }
+}

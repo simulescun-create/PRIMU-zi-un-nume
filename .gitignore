@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE/Editor
+.vscode/
+*.swp
+*.swo
+
+# Antigravity local
+.agents/
+
+# Build output
+dist/
+out/

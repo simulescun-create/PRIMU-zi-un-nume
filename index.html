@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920">
+  <title>The Battle of the Brainrot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      width: 1920px; height: 1080px;
+      background: #0a0a0f;
+      overflow: hidden;
+      font-family: 'Cinzel', serif;
+    }
+    #game-container {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+    }
+    /* Custom cursor */
+    body { cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"><text y="14" font-size="14">⚔️</text></svg>'), auto; }
+  </style>
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <!-- Phaser 3 -->
+  <script src="node_modules/phaser/dist/phaser.min.js"></script>
+
+  <!-- Utilities -->
+  <script src="game/SpriteGen.js"></script>
+
+  <!-- Scenes -->
+  <script src="game/scenes/BootScene.js"></script>
+  <script src="game/scenes/MenuScene.js"></script>
+  <script src="game/scenes/StoryScene.js"></script>
+  <script src="game/scenes/WorldScene.js"></script>
+  <script src="game/scenes/BossScene.js"></script>
+  <script src="game/scenes/UIScene.js"></script>
+
+  <!-- Entities -->
+  <script src="game/entities/Player.js"></script>
+  <script src="game/entities/Projectile.js"></script>
+  <script src="game/entities/Chest.js"></script>
+  <script src="game/entities/TungTungSahur.js"></script>
+  <script src="game/entities/TralaleloTralala.js"></script>
+
+  <!-- Game Init -->
+  <script src="game/main.js"></script>
+</body>
+</html>
